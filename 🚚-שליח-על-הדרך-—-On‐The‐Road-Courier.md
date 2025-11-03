@@ -12,7 +12,7 @@
 
 ## 📄 מסמך הרכיבים הרשמיים  
 המסמך המלא נמצא כאן: 
-
+https://github.com/444AlphaRT/RoadRunnerDelivery/wiki
 ---
 <img width="1024" height="1536" alt="ChatGPT Image Nov 4, 2025 at 12_02_18 AM" src="https://github.com/user-attachments/assets/6fd5d8da-cb9c-4ecd-8055-3c67792e9443" />
 
